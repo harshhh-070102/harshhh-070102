@@ -1,0 +1,12 @@
+trigger:
+- main
+
+pool:
+  vmImage: 'ubuntu-latest'
+
+steps:
+- script: echo "Building Hotel Management System"
+  displayName: 'Build Step'
+
+- script: echo "Running Tests"
+  displayName: 'Test Step'
